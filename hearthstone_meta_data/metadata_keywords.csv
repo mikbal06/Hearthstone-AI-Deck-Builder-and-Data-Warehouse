@@ -1,16 +1,6 @@
 id,slug,name,refText,text,gameModes
-1,"taunt
-",Taunt,Enemies must attack minions that have Taunt.,Enemies must attack this minion.,"[1, 2, 5, 7]"
-2,"spell-damage
-",Spell Damage,Your spells deal extra damage.,Your spell cards deal extra damage.,"[1, 5]"
-3,divine-shield,Divine Shield,"The first time a Shielded character takes damage, ignore it.","The first time this takes damage, ignore it.","[1, 2, 5]"
-4,charge,Charge,Can attack immediately.,Can attack immediately.,"[1, 5]"
-5,"secret
-",Secret,Hidden until a specific action occurs on your opponent's turn.,Hidden until a specific action occurs on your opponent's turn.,"[1, 5]"
-6,"stealth
-",Stealth,Can't be attacked or targeted until it attacks.,Can't be attacked or targeted until it attacks.,"[1, 2, 5]"
-8,"battlecry
-",Battlecry,Does something when you play it from your hand.,Does something when you play it from your hand.,"[1, 2, 5, 7]"
+9,"frozen
+",Frozen,Misses its next attack.,Misses its next attack.,[1]
 10,"freeze
 ",Freeze,Frozen characters lose their next attack.,Frozen characters lose their next attack.,"[1, 5]"
 11,"windfury
@@ -25,13 +15,15 @@ id,slug,name,refText,text,gameModes
 ",Silence,Removes all card text and enchantments.,Removes all card text and enchantments.,"[1, 5]"
 16,"counter
 ",Counter,A card that is Countered has no effect.,A card that is Countered has no effect.,"[1, 5]"
-17,immune,Immune,Immune characters can't be targeted by enemies or damaged.,Can't be targeted by enemies or damaged.,"[1, 5]"
+17,immune,Immune,Immune characters can't be targeted by enemies or damaged.,Can't be targeted by enemies or damaged.,"[1, 2, 5]"
 19,"spare-parts
 ",Spare Parts,Spare Parts are 1-Cost spells with minor effects.,Spare Parts are 1-Cost spells with minor effects.,[1]
 20,"inspire
 ",Inspire,Does something after you use your Hero Power.,Does something after you use your Hero Power.,[1]
 21,"discover
 ",Discover,Choose one of three cards to add to your hand.,Choose one of three cards to add to your hand.,"[1, 2, 5]"
+26,"jade-golem
+",Jade Golem,Each Jade Golem is +1/+1 bigger than the last.,Each Jade Golem is +1/+1 bigger than the last.,[1]
 31,"quest
 ",Quest,Starts in your hand. Complete for a reward.,Starts in your hand. Complete for a reward.,"[1, 5]"
 32,"poisonous
@@ -50,10 +42,11 @@ id,slug,name,refText,text,gameModes
 ",Overkill,Deal excess damage on your turn for a bonus.,Deal excess damage on your turn for a bonus.,[1]
 64,"start-of-game
 ",Start of Game,Does something before the first turn.,Does something before the first turn.,"[1, 5]"
-66,"magnetic
-",Magnetic,Play this to the left of a Mech to fuse them together!,Play this to the left of a Mech to fuse them together!,"[1, 2]"
+66,magnetic,Magnetic,Fuses together with a Mech when played to the left of it.,Fuses together with a Mech when played to the left of it.,"[1, 2]"
 71,"lackey
 ",Lackey,Lackeys are 1-Cost minions with Battlecries.,Lackeys are 1-Cost minions with Battlecries.,[1]
+72,"casts-when-drawn
+",Casts When Drawn,"Casts itself when drawn, then draw another card.","Casts itself when drawn, then draw another card.","[1, 5]"
 76,"twinspell
 ",Twinspell,Can be cast twice.,Can be cast twice.,[1]
 77,"mega-windfury
@@ -74,6 +67,8 @@ id,slug,name,refText,text,gameModes
 ",Questline,"Starts in your hand. Complete for a reward, up to 3 times!","Starts in your hand. Complete for a reward, up to 3 times!",[1]
 97,"tradeable
 ",Tradeable,Drag this into your deck to spend 1 Mana and draw a new card.,Drag this into your deck to spend 1 Mana and draw a new card.,"[1, 5]"
+98,"corrupted
+",Corrupted,Upgraded by a higher-Cost card.,Upgraded by a higher-Cost card.,[1]
 99,"frenzy
 ",Frenzy,A one-time effect after this survives damage.,A one-time effect after this survives damage.,[1]
 100,"honorable-kill
@@ -102,13 +97,14 @@ id,slug,name,refText,text,gameModes
 ",Overheal,A bonus if restored past full Health.,A bonus if restored past full Health.,[1]
 257,"manathirst-(x)
 ",Manathirst (X),A bonus if you have X Mana Crystals.,A bonus if you have X Mana Crystals.,[1]
-261,"venomous
-",Venomous,Destroy the first minion this deals damage to.,Destroy the first minion this deals damage to.,[2]
+261,venomous,Venomous,Destroy the first minion this deals damage to each combat.,Destroy the first minion this deals damage to each combat.,[2]
 265,elusive,Elusive,Can't be targeted by spells or Hero Powers.,Can't be targeted by spells or Hero Powers.,"[1, 5]"
 266,"forge		
 ",Forge,Drag this to your deck to spend (2) Mana for an upgrade.,Drag this to your deck to spend (2) Mana for an upgrade.,[1]
 270,"titan
 ",Titan,Click on a Titan to use 1 of 3 abilities instead of attacking.,Click on a Titan to use 1 of 3 abilities instead of attacking.,"[1, 5]"
+291,"summoned-when-drawn
+",Summoned When Drawn,"Summons itself when drawn, then draw another card.","Summons itself when drawn, then draw another card.","[1, 5]"
 294,miniaturize,Miniaturize,Get a 1-Cost 1/1 copy of this.,Get a 1-Cost 1/1 copy of this.,[1]
 295,mini,Mini,A 1-Cost 1/1 copy of another card.,A 1-Cost 1/1 copy of another card.,[1]
 297,"quickdraw
@@ -117,14 +113,35 @@ id,slug,name,refText,text,gameModes
 ",Excavate,Dig for increasingly rarer treasures. Resets after the highest Rarity.,Dig for increasingly rarer treasures. Resets after the highest Rarity.,[1]
 300,pass,Pass,Send to your teammate's hand.,Send to your teammate's hand.,[2]
 303,buddy,Buddy,A powerful minion unique to each Hero Power.,A powerful minion unique to each Hero Power.,[2]
+307,rogue-tourist,Rogue Tourist,Your deck may include Rogue cards from Perils in Paradise.,Your deck may include Rogue cards from Perils in Paradise.,[1]
+308,warlock-tourist,Warlock Tourist,Your deck may include Warlock cards from Perils in Paradise.,Your deck may include Warlock cards from Perils in Paradise.,[1]
+309,death-knight-tourist,Death Knight Tourist,Your deck may include Death Knight cards from Perils in Paradise.,Your deck may include Death Knight cards from Perils in Paradise.,[1]
+310,shaman-tourist,Shaman Tourist,Your deck may include Shaman cards from Perils in Paradise.,Your deck may include Shaman cards from Perils in Paradise.,[1]
+311,demon-hunter-tourist,Demon Hunter Tourist,Your deck may include Demon Hunter cards from Perils in Paradise.,Your deck may include Demon Hunter cards from Perils in Paradise.,[1]
+312,priest-tourist,Priest Tourist,Your deck may include Priest cards from Perils in Paradise.,Your deck may include Priest cards from Perils in Paradise.,[1]
+313,hunter-tourist,Hunter Tourist,Your deck may include Hunter cards from Perils in Paradise.,Your deck may include Hunter cards from Perils in Paradise.,[1]
+314,warrior-tourist,Warrior Tourist,Your deck may include Warrior cards from Perils in Paradise.,Your deck may include Warrior cards from Perils in Paradise.,[1]
+315,druid-tourist,Druid Tourist,Your deck may include Druid cards from Perils in Paradise.,Your deck may include Druid cards from Perils in Paradise.,[1]
+316,mage-tourist,Mage Tourist,Your deck may include Mage cards from Perils in Paradise.,Your deck may include Mage cards from Perils in Paradise.,[1]
+317,paladin-tourist,Paladin Tourist,Your deck may include Paladin cards from Perils in Paradise.,Your deck may include Paladin cards from Perils in Paradise.,[1]
 318,imbue,Imbue,Get a new Hero Power that upgrades each time you Imbue.,Get a new Hero Power that upgrades each time you Imbue.,"[1, 5]"
-319,dark-gift,Dark Gift,A bonus attached to a minion.,A bonus attached to a minion.,"[1, 5]"
+319,dark-gift,Dark Gift,A bonus attached to a minion.,A bonus attached to a minion.,"[1, 2, 5]"
 320,temporary,Temporary,Discarded at the end of your turn.,Discarded at the end of your turn.,"[1, 5]"
 323,starship,Starship,Has the stats and effects of your dead Pieces. Click to launch!,Has the stats and effects of your dead Pieces. Click to launch!,[1]
+334,bonus-keywords,Bonus Keywords,"Taunt, Divine Shield, Reborn, Venomous, Windfury, Resilient","Taunt, Divine Shield, Reborn, Venomous, Windfury, Resilient",[2]
 344,rewind,Rewind,May be replayed once for a potentially different outcome.,May be replayed once for a potentially different outcome.,"[1, 5]"
 351,kindred,Kindred,A bonus if you played the same minion type/spell school last turn.,A bonus if you played the same minion type/spell school last turn.,"[1, 5]"
 356,fabled,Fabled,Also adds 2 unique cards to your starting deck.,Also adds 2 unique cards to your starting deck.,"[1, 5]"
 357,fabled+,Fabled+,Also adds 9 unique cards to your starting deck.,Also adds 9 unique cards to your starting deck.,"[1, 5]"
 360,rally,Rally,Does something whenever it attacks.,Does something whenever it attacks.,[2]
+371,shatter,Shatter,Splits into two halves that recombine when adjacent in hand.,Splits into two halves that recombine when adjacent in hand.,"[1, 5]"
 378,herald,Herald,Summon your colossal's appendage as a soldier. Upgrade them every 2 Heralds.,Summon your colossal's appendage as a soldier. Upgrade them every 2 Heralds.,"[1, 5]"
 382,prepare,Prepare,"Drag to your deck to spend leftover Mana. Next turn, discount this by the amount spent (plus 1 extra!)","Drag to your deck to spend leftover Mana. Next turn, discount this by the amount spent (plus 1 extra!)","[1, 5]"
+397,assemble,Assemble,Get a random minion. Change half its text.,Get a random minion. Change half its text.,"[1, 5]"
+415,fodder,Fodder,"While in the Tavern, this feeds itself to a random friendly Demon.","While in the Tavern, this feeds itself to a random friendly Demon.",[2]
+427,deity,Deity (X),"After X friendly Aberrations die each combat, awaken a / .","After X friendly Aberrations die each combat, awaken a / .",[2]
+431,old-god,Old God,"Instead of attacking, use 2 of 4 abilities. <i>One <b>Old God</b> per deck.</i>","Instead of attacking, use 2 of 4 abilities. <i>One <b>Old God</b> per deck.</i>","[1, 5]"
+434,activate-(x),Activate (X),"Once per turn, click to spend X Gold for an effect.","Once per turn, click to spend X Gold for an effect.",[2]
+442,resilient,Resilient,Takes half damage when attacked.,Takes half damage when attacked.,[2]
+443,mission,Mission,Complete for a one-time reward.,Complete for a one-time reward.,[2]
+444,elemental-invocation,Elemental Invocation,A Tavern spell that gives stats and a temporary Bonus Keyword to Elementals.,A Tavern spell that gives stats and a temporary Bonus Keyword to Elementals.,[2]
